@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Measured MetaTrader Broker Latency Dataset"
+authors:
+  - name: "metatraderVPS"
+    website: "https://metatrader-vps.com"
+type: dataset
+license: CC-BY-4.0
+date-released: 2026-12-20
+url: "https://metatrader-vps.com/vps-hosting/latency-dataset/"
+repository-code: "https://github.com/jxnfrd/mt-broker-latency"
+abstract: "TCP round-trip times from the nearest cloud region to 5,158 live MT4/MT5 broker servers across 2,522 brokers, measured 2026-08-09 to 2026-09-01. Conservative upper bound; method and failure modes documented at the source URL."

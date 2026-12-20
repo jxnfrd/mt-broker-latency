@@ -1,0 +1,10 @@
+{
+  "title": "Measured MetaTrader Broker Latency Dataset",
+  "upload_type": "dataset",
+  "description": "TCP connect round-trip times from the nearest sellable region to 5,158 live MetaTrader 4/5 broker servers across 2,522 brokers, measured 2026-08-09 to 2026-09-01. One row per server: server name, broker company, platform, closest region city/country, measured ms, date. Conservative upper bound; method, validation against terminal ping and known failure modes are documented at https://metatrader-vps.com/vps-hosting/latency-dataset/",
+  "creators": [{"name": "metatraderVPS"}],
+  "license": "cc-by-4.0",
+  "keywords": ["MetaTrader", "MT4", "MT5", "forex", "latency", "broker servers", "trading infrastructure", "dataset"],
+  "related_identifiers": [{"identifier": "https://metatrader-vps.com/vps-hosting/latency-dataset/", "relation": "isSupplementTo", "scheme": "url"}],
+  "access_right": "open"
+}
