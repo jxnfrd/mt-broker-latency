@@ -1,5 +1,7 @@
 # Measured MetaTrader Broker Latency Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25453843.svg)](https://doi.org/10.5281/zenodo.25453843)
+
 Real TCP round-trip times from the nearest cloud region to **5,158 live MT4/MT5 broker servers**
 across **2,522 brokers**, measured 2026-08-09 to 2026-09-01. Every row is dated.
 
@@ -52,3 +54,7 @@ Source and full method: **https://metatrader-vps.com/vps-hosting/latency-dataset
 > Retrieved from https://metatrader-vps.com/vps-hosting/latency-dataset/
 
 Corrections and re-measurement requests: open an issue.
+
+## Cite
+
+metatraderVPS (2026). *Measured MetaTrader Broker Latency Dataset* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25453843

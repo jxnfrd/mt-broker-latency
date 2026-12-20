@@ -5,6 +5,8 @@ authors:
   - name: "metatraderVPS"
     website: "https://metatrader-vps.com"
 type: dataset
+doi: 10.5281/zenodo.25453843
+version: "2026.12"
 license: CC-BY-4.0
 date-released: 2026-12-20
 url: "https://metatrader-vps.com/vps-hosting/latency-dataset/"
