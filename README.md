@@ -55,6 +55,8 @@ Source and full method: **https://metatrader-vps.com/vps-hosting/latency-dataset
 
 Corrections and re-measurement requests: open an issue.
 
+Mirrors: [Zenodo (DOI)](https://doi.org/10.5281/zenodo.25453843) · [Kaggle](https://www.kaggle.com/datasets/metatradervpscom/measured-metatrader-broker-latency)
+
 ## Cite
 
 metatraderVPS (2026). *Measured MetaTrader Broker Latency Dataset* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25453843
